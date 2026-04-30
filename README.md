@@ -1,1 +1,1 @@
-# Dep-CFS-Both-Prediction
+# Depression vs CFS(Prediction)
